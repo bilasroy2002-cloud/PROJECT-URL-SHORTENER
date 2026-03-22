@@ -1,0 +1,35 @@
+# Maven, IDE, and OS files
+target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.class
+*.log
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# IDE specific
+.gradle/
+build/
+out/
+
+# Environment files
+.env
+.env.local
+application-local.properties
+
+# Database
+database/
+data/
